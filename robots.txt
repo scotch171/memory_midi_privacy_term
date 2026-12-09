@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scotch171.github.io/memory_midi_privacy_term/sitemap.xml
