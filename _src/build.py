@@ -39,6 +39,7 @@ def head(lang, slug, title, desc):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:url" content="{BASE}{p}"><meta property="og:image" content="{BASE}assets/pads.jpg">
 <meta name="apple-itunes-app" content="app-id=6792041521">
 <meta name="theme-color" content="#000000">
+<meta name="google-site-verification" content="ARKXEhWXkUT_wIQAq7jeYWOYWiCTEMZiR6qcAMk3VFM">
 {FONTS}
 <link rel="stylesheet" href="{rel(p, 'assets/site.css')}">
 {ld}
