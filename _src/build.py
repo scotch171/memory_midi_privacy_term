@@ -4,7 +4,9 @@ from content import C, APP
 OUT = sys.argv[1]
 BASE = "https://scotch171.github.io/memory_midi_privacy_term/"
 LANGS = ["en", "ja", "es", "ru"]
-SLUGS = ["", "ableton/", "windows/", "keyboard/"]
+SLUGS = ["", "ableton/", "fl-studio/", "windows/", "keyboard/"]
+KEYS = ["ableton", "fl", "windows", "keyboard"]
+NG = len(KEYS)
 DAWS = ["Ableton Live", "Logic Pro", "FL Studio", "Bitwig", "Reaper", "Cubase", "Studio One", "GarageBand"]
 COL = {"amber": "var(--amber)", "cyan": "var(--cyan)", "violet": "var(--violet)"}
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wdth,wght@150,800&family=Martian+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">'
@@ -49,7 +51,7 @@ def head(lang, slug, title, desc):
 
 def header(lang, slug):
     t = C[lang]; p = path(lang, slug)
-    links = [(path(lang, s), n) for s, n in zip(SLUGS[1:], t["nav"][:3])]
+    links = [(path(lang, s), n) for s, n in zip(SLUGS[1:], t["nav"][:NG])]
     nav = "".join(f'<a href="{rel(p, h)}"{" aria-current=page" if h == p else ""}>{e(n)}</a>' for h, n in links)
     langs = "".join(f'<a href="{rel(p, path(l, slug))}" hreflang="{l}" lang="{l}"{" aria-current=true" if l == lang else ""}>{e(C[l]["short"])}</a>' for l in LANGS)
     return f'''<header class="top"><a class="logo display" href="{rel(p, path(lang, ''))}">MEMORY MIDI</a>
@@ -59,7 +61,7 @@ def header(lang, slug):
 def footer(lang, slug):
     t = C[lang]; p = path(lang, slug)
     return f'''<footer class="bottom"><div class="wrap"><span>© 2026 Memory MIDI</span>
-<span style="display:flex;gap:20px"><a href="{rel(p, 'privacy/')}">{e(t["nav"][3])}</a><a href="{APP}">App Store</a></span></div></footer>
+<span style="display:flex;gap:20px"><a href="{rel(p, 'privacy/')}">{e(t["nav"][NG])}</a><a href="{APP}">App Store</a></span></div></footer>
 </body></html>
 '''
 
@@ -101,9 +103,10 @@ def home(lang):
 
 def guide(lang, key, slug):
     t = C[lang]; g = t["pages"][key]; p = path(lang, slug)
-    secs = "".join(f'<section><h2 class="display">{e(h)}</h2>{body}</section>' for h, body in g["sections"])
+    a = rel(p, "assets/")
+    secs = "".join(f'<section><h2 class="display">{e(h)}</h2>{body.replace("{A}", a)}</section>' for h, body in g["sections"])
     tag, nh, nb = g["note"]
-    others = "".join(f'<a href="{rel(p, path(lang, s))}">{e(n)}</a>' for s, n in zip(SLUGS[1:], t["nav"][:3]) if s != slug)
+    others = "".join(f'<a href="{rel(p, path(lang, s))}">{e(n)}</a>' for s, n in zip(SLUGS[1:], t["nav"][:NG]) if s != slug)
     return head(lang, slug, g["title"], g["desc"]) + header(lang, slug) + f'''
 <main class="guide wrap"><article>
 <span class="crumbs mono">{e(t["guides_crumb"])} / {e(t["nav"][SLUGS.index(slug) - 1]).upper()}</span>
@@ -120,7 +123,7 @@ def guide(lang, key, slug):
 
 urls = []
 for lang in LANGS:
-    pages = [("", home(lang))] + [(s, guide(lang, k, s)) for s, k in zip(SLUGS[1:], ["ableton", "windows", "keyboard"])]
+    pages = [("", home(lang))] + [(s, guide(lang, k, s)) for s, k in zip(SLUGS[1:], KEYS)]
     for slug, doc in pages:
         p = path(lang, slug)
         d = os.path.join(OUT, p); os.makedirs(d, exist_ok=True)

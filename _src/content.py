@@ -5,7 +5,7 @@ C = {}
 
 C["en"] = dict(
     name="English", short="EN",
-    nav=["Ableton Live", "Windows / rtpMIDI", "MIDI keyboard", "Privacy"],
+    nav=["Ableton Live", "FL Studio", "Windows / rtpMIDI", "MIDI keyboard", "Privacy"],
     get="Download on the App Store", get_short="Get Memory MIDI free",
     home_title="Memory MIDI — free iPhone MIDI controller for Ableton, FL Studio, Logic",
     home_desc="Use your iPhone as a free wireless MIDI controller: drum pads, keys, faders and XY pad for Ableton Live, FL Studio, Logic Pro and any DAW. Mac and Windows. Apple Watch knob.",
@@ -23,7 +23,7 @@ C["en"] = dict(
     steps=[("Same Wi-Fi", "Put your iPhone and computer on one network. On Windows, install the free rtpMIDI driver."),
            ("Tap your computer", "Pick it once in the app. Next time the iPhone reconnects by itself."),
            ("Turn on the input", "In your DAW's MIDI settings. Step-by-step guides below.")],
-    guides=["Ableton Live guide →", "Windows + rtpMIDI →", "iPhone as MIDI keyboard →"],
+    guides=["Ableton Live guide →", "FL Studio guide →", "Windows + rtpMIDI →", "iPhone as MIDI keyboard →"],
     cmp_h="How it compares", cmp_cols=["APP", "PRICE", "DAWS", "WINDOWS", "APPLE WATCH"],
     free="Free", yes="Yes", no="No", any="Any", logic_only="Logic, GarageBand",
     cmp_note="Prices from the US App Store, December 2026.",
@@ -80,7 +80,7 @@ C["en"]["pages"] = {
 
 C["ja"] = dict(
     name="日本語", short="日本語",
-    nav=["Ableton Live", "Windows / rtpMIDI", "MIDIキーボード", "プライバシー"],
+    nav=["Ableton Live", "FL Studio", "Windows / rtpMIDI", "MIDIキーボード", "プライバシー"],
     get="App Storeでダウンロード", get_short="Memory MIDIを無料で入手",
     home_title="Memory MIDI — iPhoneを無料のMIDIコントローラーに（Ableton・FL Studio・Logic）",
     home_desc="iPhoneを無料のワイヤレスMIDIコントローラーに。ドラムパッド、鍵盤、フェーダー、XYパッドでAbleton Live、FL Studio、Logic Proなど全てのDAWを操作。Mac・Windows対応、Apple Watchのノブも。",
@@ -98,7 +98,7 @@ C["ja"] = dict(
     steps=[("同じWi-Fiに", "iPhoneとパソコンを同じネットワークに。Windowsでは無料のrtpMIDIを入れます。"),
            ("パソコンをタップ", "アプリで一度選ぶだけ。次回からiPhoneが自動で再接続します。"),
            ("入力をオン", "DAWのMIDI設定で。詳しい手順は下のガイドへ。")],
-    guides=["Ableton Liveガイド →", "Windows + rtpMIDI →", "iPhoneをMIDIキーボードに →"],
+    guides=["Ableton Liveガイド →", "FL Studioガイド →", "Windows + rtpMIDI →", "iPhoneをMIDIキーボードに →"],
     cmp_h="他のアプリとの比較", cmp_cols=["アプリ", "価格", "DAW", "WINDOWS", "APPLE WATCH"],
     free="無料", yes="○", no="×", any="すべて", logic_only="Logic、GarageBand",
     cmp_note="価格は米国App Store、2026年12月時点。",
@@ -153,7 +153,7 @@ C["ja"]["pages"] = {
 
 C["es"] = dict(
     name="Español", short="ES",
-    nav=["Ableton Live", "Windows / rtpMIDI", "Teclado MIDI", "Privacidad"],
+    nav=["Ableton Live", "FL Studio", "Windows / rtpMIDI", "Teclado MIDI", "Privacidad"],
     get="Descargar en el App Store", get_short="Consigue Memory MIDI gratis",
     home_title="Memory MIDI — controlador MIDI gratis para iPhone (Ableton, FL Studio, Logic)",
     home_desc="Usa tu iPhone como controlador MIDI inalámbrico gratis: pads, teclado, faders y pad XY para Ableton Live, FL Studio, Logic Pro y cualquier DAW. Mac y Windows. Perilla en Apple Watch.",
@@ -171,7 +171,7 @@ C["es"] = dict(
     steps=[("Misma red Wi-Fi", "iPhone y computadora en la misma red. En Windows, instala el driver gratuito rtpMIDI."),
            ("Toca tu computadora", "Elígela una vez en la app. La próxima vez el iPhone se reconecta solo."),
            ("Activa la entrada", "En los ajustes MIDI de tu DAW. Guías paso a paso abajo.")],
-    guides=["Guía de Ableton Live →", "Windows + rtpMIDI →", "iPhone como teclado MIDI →"],
+    guides=["Guía de Ableton Live →", "Guía de FL Studio →", "Windows + rtpMIDI →", "iPhone como teclado MIDI →"],
     cmp_h="Comparación", cmp_cols=["APP", "PRECIO", "DAWS", "WINDOWS", "APPLE WATCH"],
     free="Gratis", yes="Sí", no="No", any="Todas", logic_only="Logic, GarageBand",
     cmp_note="Precios del App Store de EE. UU., diciembre de 2026.",
@@ -226,7 +226,7 @@ C["es"]["pages"] = {
 
 C["ru"] = dict(
     name="Русский", short="RU",
-    nav=["Ableton Live", "Windows / rtpMIDI", "MIDI-клавиатура", "Конфиденциальность"],
+    nav=["Ableton Live", "FL Studio", "Windows / rtpMIDI", "MIDI-клавиатура", "Конфиденциальность"],
     get="Загрузить в App Store", get_short="Скачать Memory MIDI бесплатно",
     home_title="Memory MIDI — бесплатный MIDI-контроллер из iPhone для Ableton, FL Studio, Logic",
     home_desc="Айфон как бесплатный беспроводной MIDI-контроллер: пэды, клавиатура, фейдеры и XY-пэд для Ableton Live, FL Studio, Logic Pro и любой DAW. Mac и Windows. Крутилка на Apple Watch.",
@@ -244,7 +244,7 @@ C["ru"] = dict(
     steps=[("Одна сеть Wi-Fi", "iPhone и компьютер в одной сети. На Windows поставьте бесплатный rtpMIDI."),
            ("Нажмите на компьютер", "Один раз выберите его в приложении. Дальше iPhone подключается сам."),
            ("Включите вход", "В настройках MIDI вашей DAW. Пошаговые гайды ниже.")],
-    guides=["Гайд по Ableton Live →", "Windows + rtpMIDI →", "Айфон как MIDI-клавиатура →"],
+    guides=["Гайд по Ableton Live →", "Гайд по FL Studio →", "Windows + rtpMIDI →", "Айфон как MIDI-клавиатура →"],
     cmp_h="Сравнение", cmp_cols=["ПРИЛОЖЕНИЕ", "ЦЕНА", "DAW", "WINDOWS", "APPLE WATCH"],
     free="Бесплатно", yes="Да", no="Нет", any="Любая", logic_only="Logic, GarageBand",
     cmp_note="Цены из App Store США, декабрь 2026.",
@@ -296,3 +296,72 @@ C["ru"]["pages"] = {
   note=("ЕСЛИ НЕ РАБОТАЕТ", "Нажимаете клавиши, а звука нет?", "Телефон сам не звучит. Проверьте, что на дорожке DAW загружен инструмент и она поставлена на запись, а вход включён в настройках MIDI."),
  ),
 }
+
+
+# --- FL Studio (скриншоты сняты в FL Studio 2026.2 на Mac, 2026-12-09) ---
+def _fig(img, w, h, alt, cap):
+    return f'<figure><img src="{{A}}fl/{img}" width="{w}" height="{h}" alt="{alt}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
+
+C["en"]["pages"]["fl"] = dict(
+  title="Control FL Studio with your iPhone (free MIDI controller)",
+  desc="Turn your iPhone into free wireless drum pads, keys and faders for FL Studio on Mac and Windows. Step-by-step with screenshots: MIDI settings, FPC, Link to controller.",
+  h1="Control FL Studio with your iPhone, free",
+  lead="Play FPC drums, synths and mixer faders in FL Studio from your phone over Wi-Fi. No scripts, no paid app. Tested in FL Studio 2026 on a Mac.",
+  sections=[
+   ("1. Connect the iPhone", "<p>On a Mac, create a network session in Audio MIDI Setup (<a href=\"../ableton/\">step 1 here</a>). On Windows, install rtpMIDI (<a href=\"../windows/\">Windows guide</a>). Then in Memory MIDI open Settings → Connection → Wi-Fi and tap your computer once. In Settings → DAW pick <b>FL Studio</b>: pads switch to General MIDI drums and note names match FL (middle C is C5).</p>"),
+   ("2. Enable the input in FL Studio", "<p>Open <b>Options → MIDI settings</b>.</p>" + _fig("options-midi-settings.jpg", 520, 470, "FL Studio Options menu, MIDI settings", "Options → MIDI settings") + "<p>In the <b>Input</b> list click the network session (on a Mac it is called <b>Network RTP Session 1</b>), press <b>Enable</b> and leave Controller type as <b>generic controller</b>. A green power icon appears next to the input.</p>" + _fig("midi-input-enable.jpg", 668, 900, "FL Studio MIDI settings with Network RTP Session 1 enabled", "Input → Network RTP Session 1 → Enable")),
+   ("3. Play drums with FPC", "<p>Choose <b>Add → FPC</b> and click <b>FPC</b> in the Channel Rack so it is the selected channel (a green bar lights up next to its name). Now the Drum Pads tab plays it: kick and snare on the bottom row, hats in the middle, tom and crash on top. Use the arrows next to the kit name to try other kits, or drag a sample from the Browser onto an FPC pad to replace its sound.</p>" + _fig("channel-rack-fpc.jpg", 730, 431, "FPC drum plugin in FL Studio", "Channel Rack: FPC selected. FPC pads: Kick, Snare, Hats, Toms, Crash")),
+   ("4. Switch instruments", "<p>Notes from the phone go to the channel selected in the <b>Channel Rack</b> (F6). Click another channel, a synth or FPC, and the pads and keys play that one. Keys work the same way: pick a synth channel and hold the phone sideways.</p>"),
+   ("5. Record a pattern", "<p>Switch the transport to <b>PAT</b>, press record, then Play, and drum on the phone. Notes land in the pattern's piano roll and the loop keeps playing, so you can add a layer on each pass. Start and stop with the space bar on the computer: FL Studio doesn't take play or record commands from a generic controller, so this profile has no Voice Record tab.</p>"),
+   ("6. Map faders and buttons", "<p>Right-click a mixer fader or a plugin knob → <b>Link to controller</b>, move a fader in the app, done. FL fills in the CC number itself. To map many at once, use <b>Options → Multilink to controllers</b> (Cmd+J on Mac, Ctrl+J on Windows): click FL controls one by one, then move the app controls in the same order.</p>" + _fig("link-to-controller.jpg", 355, 390, "Link to controller in FL Studio", "Right-click → Link to controller, then move a fader in the app") + "<p>Links can be <b>global</b>: FL restores them at every start and uses them in every project, so you map once. Your links are listed in the Browser under <b>Current project → Remote control</b>.</p>" + _fig("remote-links.jpg", 200, 230, "Remote control links in the FL Studio Browser", "Current project → Remote control")),
+  ],
+  note=("IF IT DOESN'T WORK", "Nothing reacts at all?", "The input isn't enabled. Open Options → MIDI settings, click the network session under Input and press Enable. Pads play but a fader does nothing? In FL a fader works only after Link to controller. FL can't send its values back, so if you move a fader with the mouse, the app still shows its old position."),
+)
+
+C["ru"]["pages"]["fl"] = dict(
+  title="Как подключить айфон к FL Studio (бесплатный MIDI-контроллер)",
+  desc="Айфон как бесплатные беспроводные пэды, клавиши и фейдеры для FL Studio на Mac и Windows. Пошагово со скриншотами: MIDI settings, FPC, Link to controller.",
+  h1="Айфон как MIDI-контроллер для FL Studio",
+  lead="Играйте на FPC, синтах и фейдерах микшера FL Studio с телефона по Wi-Fi. Без скриптов и платных приложений. Проверено в FL Studio 2026 на Mac.",
+  sections=[
+   ("1. Подключите айфон", "<p>На Mac создайте сетевую сессию в Audio MIDI Setup (<a href=\"../ableton/\">шаг 1 здесь</a>), на Windows поставьте rtpMIDI (<a href=\"../windows/\">гайд для Windows</a>). Затем в Memory MIDI: Settings → Connection → Wi-Fi, один раз нажмите на компьютер. В Settings → DAW выберите <b>FL Studio</b>: пэды перейдут на General MIDI, а названия нот совпадут с FL (до первой октавы — C5).</p>"),
+   ("2. Включите вход в FL Studio", "<p>Откройте <b>Options → MIDI settings</b>.</p>" + _fig("options-midi-settings.jpg", 520, 470, "Меню Options в FL Studio, пункт MIDI settings", "Options → MIDI settings") + "<p>В списке <b>Input</b> нажмите на сетевую сессию (на Mac она называется <b>Network RTP Session 1</b>), нажмите <b>Enable</b>, Controller type оставьте <b>generic controller</b>. Рядом со входом загорится зелёный значок питания.</p>" + _fig("midi-input-enable.jpg", 668, 900, "MIDI settings FL Studio, вход Network RTP Session 1 включён", "Input → Network RTP Session 1 → Enable")),
+   ("3. Играйте на FPC", "<p>Выберите <b>Add → FPC</b> и кликните <b>FPC</b> в Channel Rack, чтобы канал стал выбранным (справа от имени загорится зелёная полоска). Теперь вкладка Drum Pads играет его: бочка и малый в нижнем ряду, хэты в среднем, том и крэш сверху. Стрелки у названия набора листают другие киты, а свой звук можно поставить, перетащив сэмпл из Browser на пэд FPC.</p>" + _fig("channel-rack-fpc.jpg", 730, 431, "Драм-машина FPC в FL Studio", "Channel Rack: выбран FPC. Пэды FPC: Kick, Snare, хэты, томы, крэш")),
+   ("4. Переключайте инструменты", "<p>Ноты с телефона идут в канал, выбранный в <b>Channel Rack</b> (F6). Нажали другой канал (синт, FPC), и пэды с клавишами играют уже его. Вкладка Keys так же: выберите канал синта и поверните телефон боком.</p>"),
+   ("5. Запишите паттерн", "<p>Переключите транспорт в <b>PAT</b>, включите запись, нажмите Play и играйте пэдами. Ноты лягут в piano roll паттерна, луп повторяется, и можно наслаивать партию на каждом круге. Старт и стоп — пробелом на компьютере: FL Studio не принимает команды транспорта от обычного контроллера, поэтому вкладки Voice Record в этом профиле нет.</p>"),
+   ("6. Назначьте фейдеры и кнопки", "<p>Правый клик по фейдеру микшера или ручке плагина → <b>Link to controller</b>, подвигайте фейдер в приложении, готово: номер CC FL подставит сам. Много сразу: <b>Options → Multilink to controllers</b> (Cmd+J на Mac, Ctrl+J на Windows), щёлкните регуляторы FL по очереди, затем двигайте контролы приложения в том же порядке.</p>" + _fig("link-to-controller.jpg", 355, 390, "Link to controller in FL Studio", "Правый клик → Link to controller, затем подвигайте фейдер в приложении") + "<p>Связки бывают <b>глобальными</b>: FL восстанавливает их при каждом запуске и использует во всех проектах, настраиваете один раз. Список связок — в Browser: <b>Current project → Remote control</b>.</p>" + _fig("remote-links.jpg", 200, 230, "Связки Remote control в Browser FL Studio", "Current project → Remote control")),
+  ],
+  note=("ЕСЛИ НЕ РАБОТАЕТ", "Ничего не реагирует?", "Вход не включён: Options → MIDI settings, нажмите сетевую сессию в Input и Enable. Пэды играют, а фейдер нет? В FL фейдер работает только после Link to controller. Обратно FL значения не отправляет: если подвинуть фейдер мышкой, в приложении останется прежнее положение."),
+)
+
+C["es"]["pages"]["fl"] = dict(
+  title="Controla FL Studio con tu iPhone (controlador MIDI gratis)",
+  desc="Convierte tu iPhone en pads, teclado y faders inalámbricos gratis para FL Studio en Mac y Windows. Paso a paso con capturas: MIDI settings, FPC, Link to controller.",
+  h1="Controla FL Studio con tu iPhone, gratis",
+  lead="Toca FPC, sintes y faders del mezclador de FL Studio desde el móvil por Wi-Fi. Sin scripts ni apps de pago. Probado en FL Studio 2026 en Mac.",
+  sections=[
+   ("1. Conecta el iPhone", "<p>En Mac crea una sesión de red en Configuración de Audio MIDI (<a href=\"../ableton/\">paso 1 aquí</a>). En Windows instala rtpMIDI (<a href=\"../windows/\">guía de Windows</a>). Luego en Memory MIDI abre Settings → Connection → Wi-Fi y toca tu ordenador una vez. En Settings → DAW elige <b>FL Studio</b>: los pads pasan a batería General MIDI y los nombres de nota coinciden con FL (el do central es C5).</p>"),
+   ("2. Activa la entrada en FL Studio", "<p>Abre <b>Options → MIDI settings</b>.</p>" + _fig("options-midi-settings.jpg", 520, 470, "Menú Options de FL Studio, MIDI settings", "Options → MIDI settings") + "<p>En la lista <b>Input</b> haz clic en la sesión de red (en Mac se llama <b>Network RTP Session 1</b>), pulsa <b>Enable</b> y deja Controller type en <b>generic controller</b>. Aparece un icono verde junto a la entrada.</p>" + _fig("midi-input-enable.jpg", 668, 900, "MIDI settings de FL Studio con Network RTP Session 1 activada", "Input → Network RTP Session 1 → Enable")),
+   ("3. Toca la batería con FPC", "<p>Elige <b>Add → FPC</b> y haz clic en <b>FPC</b> en el Channel Rack para que sea el canal seleccionado (se enciende una barra verde junto al nombre). Ahora la pestaña Drum Pads lo toca: bombo y caja abajo, hi-hats en medio, tom y crash arriba. Las flechas junto al nombre del kit cambian de kit; arrastra un sample del Browser a un pad de FPC para cambiar su sonido.</p>" + _fig("channel-rack-fpc.jpg", 730, 431, "Plugin de batería FPC en FL Studio", "Channel Rack: FPC seleccionado. Pads de FPC: Kick, Snare, hi-hats, toms, crash")),
+   ("4. Cambia de instrumento", "<p>Las notas del móvil van al canal seleccionado en el <b>Channel Rack</b> (F6). Haz clic en otro canal, un sinte o FPC, y los pads y el teclado tocan ese. Keys funciona igual: elige un canal de sinte y gira el móvil.</p>"),
+   ("5. Graba un patrón", "<p>Pon el transporte en <b>PAT</b>, activa la grabación, pulsa Play y toca los pads. Las notas quedan en el piano roll del patrón y el loop sigue, así que puedes añadir capas en cada vuelta. Inicia y para con la barra espaciadora: FL Studio no acepta órdenes de transporte de un controlador genérico, por eso este perfil no tiene la pestaña Voice Record.</p>"),
+   ("6. Asigna faders y botones", "<p>Clic derecho en un fader del mezclador o un knob de plugin → <b>Link to controller</b>, mueve un fader en la app y listo: FL pone el número de CC solo. Para varios a la vez: <b>Options → Multilink to controllers</b> (Cmd+J en Mac, Ctrl+J en Windows), haz clic en los controles de FL uno a uno y mueve los de la app en el mismo orden.</p>" + _fig("link-to-controller.jpg", 355, 390, "Link to controller in FL Studio", "Clic derecho → Link to controller y mueve un fader en la app") + "<p>Los enlaces pueden ser <b>globales</b>: FL los restaura al arrancar y sirven en todos los proyectos. La lista está en el Browser, <b>Current project → Remote control</b>.</p>" + _fig("remote-links.jpg", 200, 230, "Enlaces Remote control en el Browser de FL Studio", "Current project → Remote control")),
+  ],
+  note=("SI NO FUNCIONA", "¿No reacciona nada?", "La entrada no está activada: Options → MIDI settings, haz clic en la sesión de red en Input y pulsa Enable. ¿Los pads suenan pero un fader no? En FL un fader solo funciona tras Link to controller. FL no devuelve sus valores: si mueves un fader con el ratón, la app sigue mostrando la posición anterior."),
+)
+
+C["ja"]["pages"]["fl"] = dict(
+  title="iPhoneでFL Studioを操作（無料MIDIコントローラー）",
+  desc="iPhoneをFL Studio用の無料ワイヤレスドラムパッド、鍵盤、フェーダーに。MacとWindows対応。スクリーンショット付き手順：MIDI settings、FPC、Link to controller。",
+  h1="iPhoneでFL Studioを無料で操作",
+  lead="Wi-Fi経由でスマホからFPC、シンセ、ミキサーのフェーダーを演奏。スクリプトも有料アプリも不要。MacのFL Studio 2026で確認済み。",
+  sections=[
+   ("1. iPhoneを接続", "<p>MacではAudio MIDI設定でネットワークセッションを作成（<a href=\"../ableton/\">手順1はこちら</a>）。WindowsではrtpMIDIを入れます（<a href=\"../windows/\">Windowsガイド</a>）。Memory MIDIでSettings → Connection → Wi-Fiを開き、パソコンを一度タップ。Settings → DAWで<b>FL Studio</b>を選ぶと、パッドがGeneral MIDIドラムになり、音名もFLと同じ（中央のドはC5）になります。</p>"),
+   ("2. FL Studioで入力をオン", "<p><b>Options → MIDI settings</b>を開きます。</p>" + _fig("options-midi-settings.jpg", 520, 470, "FL StudioのOptionsメニュー、MIDI settings", "Options → MIDI settings") + "<p><b>Input</b>の一覧でネットワークセッション（Macでは<b>Network RTP Session 1</b>）をクリックし、<b>Enable</b>を押します。Controller typeは<b>generic controller</b>のままで。入力の横に緑の電源アイコンが付きます。</p>" + _fig("midi-input-enable.jpg", 668, 900, "Network RTP Session 1を有効にしたFL StudioのMIDI settings", "Input → Network RTP Session 1 → Enable")),
+   ("3. FPCでドラムを叩く", "<p><b>Add → FPC</b>を選び、Channel Rackで<b>FPC</b>をクリックして選択チャンネルにします（名前の横に緑のバーが点灯）。これでDrum Padsタブが鳴らします。下段がキックとスネア、中段がハイハット、上段がタムとクラッシュ。キット名の横の矢印で別のキットに切り替え、BrowserのサンプルをFPCのパッドにドラッグすると音を差し替えられます。</p>" + _fig("channel-rack-fpc.jpg", 730, 431, "FL StudioのFPCドラムプラグイン", "Channel Rack：FPCを選択。FPCのパッド：キック、スネア、ハイハット、タム、クラッシュ")),
+   ("4. 楽器を切り替える", "<p>スマホからのノートは<b>Channel Rack</b>（F6）で選択中のチャンネルに届きます。別のチャンネル（シンセやFPC）をクリックすれば、パッドと鍵盤はそれを演奏します。Keysも同じで、シンセのチャンネルを選んでスマホを横向きにします。</p>"),
+   ("5. パターンを録音", "<p>トランスポートを<b>PAT</b>にして録音をオン、Playを押してパッドを叩きます。ノートはパターンのピアノロールに入り、ループが続くので周回ごとに重ねられます。再生と停止はパソコンのスペースキーで。FL Studioは汎用コントローラーからのトランスポート操作を受け付けないため、このプロファイルにVoice Recordタブはありません。</p>"),
+   ("6. フェーダーとボタンを割り当て", "<p>ミキサーのフェーダーやプラグインのノブを右クリック → <b>Link to controller</b>、アプリでフェーダーを動かせば完了。CC番号はFLが自動で入れます。まとめて割り当てるなら<b>Options → Multilink to controllers</b>（MacはCmd+J、WindowsはCtrl+J）：FLのつまみを順にクリックし、同じ順でアプリのコントロールを動かします。</p>" + _fig("link-to-controller.jpg", 355, 390, "Link to controller in FL Studio", "右クリック → Link to controller、アプリでフェーダーを動かす") + "<p>リンクは<b>グローバル</b>にもでき、起動のたびに復元され全プロジェクトで使えます。一覧はBrowserの<b>Current project → Remote control</b>にあります。</p>" + _fig("remote-links.jpg", 200, 230, "FL StudioのBrowserにあるRemote controlリンク", "Current project → Remote control")),
+  ],
+  note=("うまくいかないとき", "何も反応しない？", "入力がオンになっていません。Options → MIDI settingsでInputのネットワークセッションをクリックしてEnableを押してください。パッドは鳴るのにフェーダーが効かない場合、FLではLink to controllerの後でないと動きません。FLは値を送り返さないので、マウスでフェーダーを動かしてもアプリには前の位置が表示されます。"),
+)
